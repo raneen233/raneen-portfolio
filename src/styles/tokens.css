@@ -1,0 +1,26 @@
+:root {
+  --bg: #fff8f7;
+  --surface: #ffffff;
+  --fg: #201215;
+  --muted: #6e5a5d;
+  --line: #ebd7d6;
+  --accent: #b3202f;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 48px;
+  --radius: 16px;
+}
+
+[data-theme="dark"] {
+  --bg: #150a0d;
+  --surface: #1e1115;
+  --fg: #f8ecec;
+  --muted: #bfa5a8;
+  --line: #38222a;
+  --accent: #ff7684;
+}
